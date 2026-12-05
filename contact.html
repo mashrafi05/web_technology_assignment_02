@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Bangladesh — discover beaches, hills, forests, tea gardens and culture.">
+  <title>Contact | Explore Bangladesh</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { forest: '#123b32', leaf: '#1e5948', gold: '#e8b968', sand: '#f7f5ef' },
+        fontFamily: { display: ['Georgia', 'serif'] },
+        boxShadow: { soft: '0 18px 50px rgba(18,59,50,.12)' }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>body{font-family:'DM Sans',sans-serif} .hero-bg{background-position:center;background-size:cover} .text-balance{text-wrap:balance}</style>
+</head>
+<body class="bg-sand text-slate-800 antialiased">
+<header class="sticky top-0 z-50 border-b border-white/10 bg-white/95 backdrop-blur-xl">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+    <a href="index.html" class="flex items-center gap-3" aria-label="Explore Bangladesh home">
+      <span class="grid h-11 w-11 place-items-center rounded-2xl bg-gold text-xl text-forest shadow-sm">✦</span>
+      <span class="leading-tight"><span class="block text-[10px] font-extrabold uppercase tracking-[.24em] text-leaf">Explore</span><span class="font-display text-xl font-bold text-forest">Bangladesh</span></span>
+    </a>
+    <input id="menu" type="checkbox" class="peer hidden">
+    <label for="menu" class="cursor-pointer rounded-xl border border-slate-200 px-4 py-2 text-sm font-bold text-forest md:hidden">Menu ☰</label>
+    <nav class="absolute left-0 right-0 top-full hidden border-t bg-white px-5 py-5 shadow-xl peer-checked:block md:static md:block md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+      <div class="flex flex-col gap-4 text-sm font-semibold text-slate-600 md:flex-row md:items-center md:gap-7">
+        <a class="hover:text-leaf" href="index.html">Home</a><a class="hover:text-leaf" href="destinations.html">Destinations</a><a class="hover:text-leaf" href="packages.html">Packages</a><a class="hover:text-leaf" href="gallery.html">Gallery</a><a class="hover:text-leaf" href="about.html">About</a><a class="hover:text-leaf" href="contact.html">Contact</a>
+        <a href="contact.html" class="rounded-full bg-forest px-5 py-3 text-center font-bold text-white transition hover:bg-leaf">Plan a trip ↗</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>\n<section class="hero-bg relative isolate flex min-h-[390px] items-end bg-forest text-white" style="background-image:linear-gradient(90deg,rgba(5,31,25,.86),rgba(5,31,25,.28)),url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2000&q=85')"><div class="mx-auto w-full max-w-7xl px-5 pb-16 pt-28 lg:px-8"><p class="text-xs font-extrabold uppercase tracking-[.24em] text-gold">Start a conversation</p><h1 class="mt-4 max-w-4xl font-display text-5xl leading-[1.05] sm:text-6xl lg:text-7xl">Let’s plan a thoughtful journey.</h1><p class="mt-5 max-w-2xl text-lg leading-8 text-white/80">Have a question, a suggestion or a favourite place to share? We would love to hear from you.</p></div></section><section class="mx-auto grid max-w-7xl gap-8 px-5 py-20 lg:grid-cols-[.8fr_1.2fr] lg:px-8"><aside class="rounded-3xl bg-forest p-8 text-white sm:p-10"><p class="text-xs font-extrabold uppercase tracking-widest text-gold">Get in touch</p><h2 class="mt-4 font-display text-4xl">We’re just a message away.</h2><p class="mt-5 leading-7 text-white/70">This contact area is part of a student website demonstration. Use the example details below as placeholders in your own project.</p><div class="mt-10 space-y-7"><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Email</p><p class="mt-2">hello@explorebangladesh.example</p></div><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Based in</p><p class="mt-2">Dhaka, Bangladesh</p></div><div><p class="text-xs font-bold uppercase tracking-widest text-gold">Response hours</p><p class="mt-2">Sunday – Thursday · 10 AM – 5 PM</p></div></div></aside>
+<form action="#" method="get" class="rounded-3xl border border-slate-200 bg-white p-8 shadow-soft sm:p-10"><p class="text-xs font-extrabold uppercase tracking-widest text-leaf">Send us a note</p><h2 class="mt-3 font-display text-4xl text-forest">What’s on your mind?</h2><div class="mt-8 grid gap-5 sm:grid-cols-2"><div><label for="name" class="mb-2 block text-sm font-bold text-slate-700">Your name</label><input id="name" name="name" required placeholder="Your full name" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 outline-none transition focus:border-leaf focus:ring-4 focus:ring-leaf/10"></div><div><label for="email" class="mb-2 block text-sm font-bold text-slate-700">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 outline-none transition focus:border-leaf focus:ring-4 focus:ring-leaf/10"></div><div><label for="interest" class="mb-2 block text-sm font-bold text-slate-700">What are you interested in?</label><select id="interest" name="interest" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 outline-none focus:border-leaf"><option value="">Choose a topic</option><option>Destination suggestions</option><option>Sample travel packages</option><option>Responsible travel</option><option>Website feedback</option></select></div><div><label for="travel-date" class="mb-2 block text-sm font-bold text-slate-700">Preferred travel month</label><input id="travel-date" name="travel-month" type="month" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 outline-none focus:border-leaf"></div><div class="sm:col-span-2"><label for="message" class="mb-2 block text-sm font-bold text-slate-700">Your message</label><textarea id="message" name="message" rows="5" required placeholder="Tell us a little about the journey you have in mind..." class="w-full resize-y rounded-xl border border-slate-200 bg-sand px-4 py-3 outline-none focus:border-leaf focus:ring-4 focus:ring-leaf/10"></textarea></div></div><button type="submit" class="mt-6 rounded-full bg-forest px-7 py-4 text-sm font-extrabold text-white transition hover:-translate-y-1 hover:bg-leaf">Submit message ↗</button><p class="mt-4 text-xs leading-6 text-slate-500">Demo form only: this front-end form does not send messages to a server.</p></form></section>
+<section class="bg-white py-20"><div class="mx-auto max-w-4xl px-5"><p class="text-xs font-extrabold uppercase tracking-widest text-leaf">A few helpful notes</p><h2 class="mt-3 font-display text-4xl text-forest">Before you set off.</h2><div class="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 px-6"><details class="py-5"><summary class="cursor-pointer font-bold text-forest">Are the travel package prices real?</summary><p class="mt-3 leading-7 text-slate-600">No. The package names, durations and prices are sample content for this website project, not live quotes or confirmed bookings.</p></details><details class="py-5"><summary class="cursor-pointer font-bold text-forest">Can I use this website to book a trip?</summary><p class="mt-3 leading-7 text-slate-600">No. This is an informational front-end demonstration. It does not connect to a booking service or payment system.</p></details><details class="py-5"><summary class="cursor-pointer font-bold text-forest">Are the photographs from Bangladesh?</summary><p class="mt-3 leading-7 text-slate-600">The photographs are illustrative travel images from Unsplash and may not depict the exact named location.</p></details><details class="py-5"><summary class="cursor-pointer font-bold text-forest">Does the contact form send messages?</summary><p class="mt-3 leading-7 text-slate-600">No. A real submission workflow needs a backend or a form service.</p></details></div></div></section>\n</main>\n<section class="bg-gold">
+  <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-12 md:flex-row md:items-center md:justify-between lg:px-8">
+    <div><p class="text-xs font-extrabold uppercase tracking-[.2em] text-forest/70">Make room for a new perspective</p><h2 class="mt-2 max-w-2xl font-display text-3xl text-forest md:text-4xl">Find your own way through Bangladesh.</h2></div>
+    <a href="destinations.html" class="inline-flex w-fit rounded-full bg-forest px-7 py-4 text-sm font-bold text-white transition hover:-translate-y-1 hover:bg-leaf">Explore the country ↗</a>
+  </div>
+</section>
+<footer class="bg-[#0b2924] text-white">
+  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+    <div><a href="index.html" class="font-display text-2xl font-bold">Explore Bangladesh</a><p class="mt-4 max-w-xs text-sm leading-7 text-white/60">A visual travel guide to the coastlines, green hills, rivers and living heritage of Bangladesh.</p></div>
+    <div><h3 class="font-bold text-gold">Discover</h3><div class="mt-4 grid gap-3 text-sm text-white/65"><a href="destinations.html" class="hover:text-white">Destinations</a><a href="packages.html" class="hover:text-white">Travel ideas</a><a href="gallery.html" class="hover:text-white">Photo gallery</a></div></div>
+    <div><h3 class="font-bold text-gold">The project</h3><div class="mt-4 grid gap-3 text-sm text-white/65"><a href="about.html" class="hover:text-white">About us</a><a href="contact.html" class="hover:text-white">Contact</a><a href="index.html" class="hover:text-white">Home</a></div></div>
+    <div><h3 class="font-bold text-gold">Travel note</h3><p class="mt-4 text-sm leading-7 text-white/60">Package prices and travel details are illustrative. Check current local guidance before travelling.</p></div>
+  </div>
+  <div class="border-t border-white/10"><div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-white/45 sm:flex-row sm:justify-between lg:px-8"><span>© 2026 Explore Bangladesh · Student website project</span><span>Built with HTML &amp; Tailwind CSS</span></div></div>
+</footer>
+</body></html>
